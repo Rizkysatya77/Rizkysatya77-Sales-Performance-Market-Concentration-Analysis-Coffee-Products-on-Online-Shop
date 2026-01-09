@@ -1,0 +1,2 @@
+# Sales-Performance-Market-Concentration-Analysis-Coffee-Products-on-Tokopedia-
+This project analyzes the sales performance, market concentration, and pricing strategy of coffee products sold on Tokopedia.   The objective is to transform raw transactional data into actionable business insights that support strategic decision-making related to product focus, pricing segmentation, and regional market optimization.
